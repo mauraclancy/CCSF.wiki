@@ -1,13 +1,13 @@
-**## About me**
+## **About me**
 Hello! My name is Julia and I am studying at CCSF.
 
-** ## My Interests**
+## ** ## My Interests**
 - Web Development
 - Artificial Intelligence
 - Automotive Technology
 - Design and Digital Media
 
-**## Favorite Quote**
+## **Favorite Quote**
 Learning never stops.
 
 ## **My first website**
